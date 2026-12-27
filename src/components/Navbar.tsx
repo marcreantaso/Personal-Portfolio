@@ -43,10 +43,10 @@ export default function Navbar() {
           className="inline-flex items-center gap-2.5 whitespace-nowrap shrink-0 transition-opacity hover:opacity-90"
         >
           <img
-            src="/src/assets/images/mg_logo_transparent.png"
-            alt="MG spiderweb emblem"
+            src="/logo-mg.png"
+            alt="Marc Gian emblem"
             referrerPolicy="no-referrer"
-            className="h-8 w-8 object-contain"
+            className="h-8 w-8 rounded-full object-contain"
           />
           <span className="allo-sharp text-xl font-black tracking-[0.04em] text-[#f5f3ef] transition-colors hover:text-[#df252b]">
             MARC GIAN
