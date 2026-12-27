@@ -1,0 +1,173 @@
+@import "tailwindcss";
+
+/* Allo 1.2.5 Variable Font (optical size, weight, roundness) + True Oblique weights */
+@font-face {
+  font-family: "Allo";
+  src: url("/fonts/AlloVariable.woff2") format("woff2");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Allo";
+  src: url("/fonts/Allo-LightOblique.woff2") format("woff2");
+  font-weight: 300;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Allo";
+  src: url("/fonts/Allo-Oblique.woff2") format("woff2");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Allo";
+  src: url("/fonts/Allo-MediumOblique.woff2") format("woff2");
+  font-weight: 500;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Allo";
+  src: url("/fonts/Allo-SemiBoldOblique.woff2") format("woff2");
+  font-weight: 600;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Allo";
+  src: url("/fonts/Allo-BoldOblique.woff2") format("woff2");
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}
+
+@theme {
+  --font-display: "Allo", system-ui, -apple-system, sans-serif;
+  --font-sans: "Allo", system-ui, -apple-system, sans-serif;
+  --font-mono: "Allo", ui-monospace, SFMono-Regular, monospace;
+
+  --color-obsidian: #080808;
+  --color-surface: #101010;
+  --color-surface-elevated: #141414;
+  --color-crimson: #c81e24;
+  --color-crimson-bright: #df252b;
+  --color-crimson-deep: #4f0a0d;
+  --color-bone: #f5f3ef;
+  --color-muted: #a1a1aa;
+  --color-subtle: #71717a;
+}
+
+@layer base {
+  html {
+    background-color: #080808;
+    color: #f5f3ef;
+    font-family: "Allo", system-ui, -apple-system, sans-serif;
+    font-optical-sizing: auto;
+    font-variation-settings: "ROND" 42, "opsz" 14;
+    color-scheme: dark;
+  }
+
+  body {
+    overflow-x: clip;
+    background-color: #080808;
+    min-height: 100vh;
+  }
+
+  h1, h2, h3, .font-display-tight {
+    text-wrap: balance;
+  }
+
+  :focus-visible {
+    outline: 2px solid #df252b;
+    outline-offset: 2px;
+  }
+}
+
+/* Distinct Allo variable font personalities across the layout */
+.allo-sharp {
+  font-family: "Allo", sans-serif;
+  font-variation-settings: "ROND" 0, "opsz" 32;
+}
+
+.allo-editorial {
+  font-family: "Allo", sans-serif;
+  font-variation-settings: "ROND" 22, "opsz" 26;
+}
+
+.allo-body {
+  font-family: "Allo", sans-serif;
+  font-variation-settings: "ROND" 46, "opsz" 14;
+}
+
+.allo-round {
+  font-family: "Allo", sans-serif;
+  font-variation-settings: "ROND" 92, "opsz" 16;
+}
+
+.allo-soft {
+  font-family: "Allo", sans-serif;
+  font-variation-settings: "ROND" 72, "opsz" 20;
+}
+
+.allo-tabular {
+  font-family: "Allo", sans-serif;
+  font-variant-numeric: tabular-nums;
+  font-feature-settings: "tnum" 1, "ss01" 1;
+}
+
+.portrait-mask {
+  mask-image: linear-gradient(to bottom, black 62%, rgba(0, 0, 0, 0.85) 78%, transparent 100%);
+  -webkit-mask-image: linear-gradient(to bottom, black 62%, rgba(0, 0, 0, 0.85) 78%, transparent 100%);
+}
+
+.footer-image-mask {
+  mask-image: radial-gradient(ellipse 85% 85% at 58% 52%, black 52%, transparent 100%);
+  -webkit-mask-image: radial-gradient(ellipse 85% 85% at 58% 52%, black 52%, transparent 100%);
+}
+
+.crimson-card-surface {
+  background:
+    radial-gradient(circle at 88% 12%, rgba(200, 30, 36, 0.42), transparent 55%),
+    linear-gradient(155deg, #5e0d11 0%, #3a0709 48%, #1e0304 100%);
+}
+
+.masthead-crimson {
+  background: linear-gradient(180deg, #df2329 0%, #b3161b 52%, #5e0a0d 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #080808;
+}
+::-webkit-scrollbar-thumb {
+  background: #27272a;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #c81e24;
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Marc Gian Reantaso — Portfolio",
+  "description": "Editorial developer portfolio showcasing the GitHub repositories, computer vision systems, offline-first PWAs, and published research of Marc Gian Reantaso.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
