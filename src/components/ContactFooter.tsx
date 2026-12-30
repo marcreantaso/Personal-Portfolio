@@ -43,8 +43,7 @@ export default function ContactFooter() {
             </div>
 
             <p className="allo-body mt-4 max-w-xs text-sm leading-relaxed text-[#a1a1aa]">
-              I&apos;m currently open to software engineering internships, freelance builds, and
-              collaborative conversations around offline-first apps and computer vision.
+              Reach out for internships, freelance work, or a quick chat about a build.
             </p>
 
             <button
@@ -59,7 +58,7 @@ export default function ContactFooter() {
                   <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5" aria-hidden="true" />
                 )}
               </span>
-              {copiedEmail ? 'Email copied to clipboard' : 'Open for Freelance & Internships'}
+              {copiedEmail ? 'Email copied to clipboard' : 'Copy email address'}
             </button>
           </div>
 

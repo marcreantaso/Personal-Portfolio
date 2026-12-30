@@ -55,13 +55,13 @@ export default function EditorialTriptych({
         {/* Column 1: Education, Certifications, and Interactive Skills Matrix */}
         <div className="border-b border-white/[0.08] px-5 py-12 sm:px-8 lg:col-span-5 lg:border-b-0 lg:border-r lg:px-10 lg:py-16">
           <h2 className="allo-sharp text-3xl font-black uppercase tracking-[-0.02em] text-[#f5f3ef]">
-            Education &amp; Skills
+            Background &amp; Stack
           </h2>
 
           {/* Education and Honors */}
           <div className="mt-8">
             <h3 className="allo-round text-[11px] font-bold tracking-[0.1em] uppercase text-[#df252b]">
-              Education &amp; Wins
+              Academics &amp; Awards
             </h3>
             <div className="mt-4 space-y-5">
               {EDUCATION_ITEMS.map((item) => (
@@ -117,7 +117,7 @@ export default function EditorialTriptych({
           <div className="mt-8 border-t border-white/[0.08] pt-6">
             <div className="flex items-baseline justify-between gap-2">
               <h3 className="allo-round text-[11px] font-bold tracking-[0.1em] uppercase text-[#df252b]">
-                Skills Matrix
+                Skills
               </h3>
               <span className="allo-body text-[10px] text-[#71717a]">Select a skill to filter work</span>
             </div>

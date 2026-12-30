@@ -59,8 +59,7 @@ export default function ProjectsSection({
               Selected Projects
             </h2>
             <span className="allo-round allo-tabular text-xs font-medium text-[#71717a]">
-              {visibleProjects.length} of {filtered.length}{' '}
-              {filtered.length === 1 ? 'project' : 'projects'}
+              {visibleProjects.length} of {filtered.length}
             </span>
           </div>
 
@@ -97,7 +96,7 @@ export default function ProjectsSection({
                 onClick={onToggleShowAll}
                 className="allo-round group inline-flex items-center gap-2 text-[11px] font-semibold tracking-[0.08em] uppercase text-[#d4d4d8] whitespace-nowrap shrink-0 transition-colors hover:text-[#df252b]"
               >
-                {showAll ? 'Show Highlights' : 'View All Projects'}
+                {showAll ? 'Highlights' : 'View All'}
                 <ArrowRight className="h-3.5 w-3.5 transition-transform group-hover:translate-x-1" />
               </button>
             )}

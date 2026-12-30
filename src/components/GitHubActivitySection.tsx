@@ -55,10 +55,9 @@ export default function GitHubActivitySection({
         <div className="flex flex-col gap-4 border-b border-white/[0.08] pb-5 sm:flex-row sm:items-end sm:justify-between">
           <div>
             <h2 className="allo-sharp text-3xl font-black uppercase tracking-[-0.02em] text-[#f5f3ef] sm:text-4xl">
-              GitHub Repositories
+              Open Source
             </h2>
             <p className="allo-body mt-1 text-xs text-[#a1a1aa]">
-              Public repositories from{' '}
               <a
                 href={PROFILE.github}
                 target="_blank"
@@ -71,7 +70,7 @@ export default function GitHubActivitySection({
               <span className="allo-tabular font-bold text-[#df252b]">
                 {totalContributions}
               </span>{' '}
-              contributions in the last year
+              contributions this year
             </p>
           </div>
 
@@ -85,7 +84,7 @@ export default function GitHubActivitySection({
               className={`h-3.5 w-3.5 ${isLoading ? 'animate-spin' : ''}`}
               aria-hidden="true"
             />
-            {isLoading ? 'Syncing' : 'Refresh GitHub'}
+            {isLoading ? 'Syncing' : 'Refresh'}
           </button>
         </div>
 
